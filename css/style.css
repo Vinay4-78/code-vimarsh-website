@@ -1,0 +1,99 @@
+body {
+  margin: 0;
+  background: #0b0b0f;
+  color: #fff;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.sidebar {
+  width: 80px;
+  height: 100vh;
+  position: fixed;
+  background: #12121a;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.sidebar a {
+  color: #aaa;
+  text-decoration: none;
+  margin: 20px 0;
+  display: flex;
+  align-items: center;
+}
+
+.sidebar span {
+  display: none;
+  margin-left: 10px;
+}
+
+.sidebar a:hover span {
+  display: inline;
+}
+
+.sidebar i {
+  font-size: 20px;
+}
+
+.logo img {
+  width: 40px;
+  margin: 20px 0;
+}
+
+.content {
+  margin-left: 80px;
+  padding: 40px;
+}
+
+.hero {
+  text-align: left;
+  padding: 80px 0;
+}
+
+.hero h1 {
+  font-size: 52px;
+}
+
+.hero button {
+  margin-top: 20px;
+  padding: 12px 30px;
+  background: linear-gradient(to right, #3b82f6, #ec4899);
+  border: none;
+  color: white;
+  border-radius: 30px;
+}
+
+.info {
+  display: flex;
+  gap: 20px;
+}
+
+.box {
+  background: #1a1a24;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+.page-title {
+  background: linear-gradient(to right, #2563eb, #db2777);
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 30px;
+}
+
+.events-grid, .team-grid {
+  display: flex;
+  gap: 20px;
+}
+
+.event-card, .member-card {
+  background: #1a1a24;
+  padding: 15px;
+  border-radius: 12px;
+}
+
+.event-card img, .member-card img {
+  width: 100%;
+  border-radius: 10px;
+}
